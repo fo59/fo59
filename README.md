@@ -17,6 +17,7 @@ I build web, mobile and desktop applications and enjoy turning ideas into practi
 | Project | Description | Stack |
 |---|---|---|
 | [**Burrowl AI**](https://github.com/fo59/burrowl-ai) | Privacy-first AI assistant for your phone. Answers from the web with cited sources; personal data is removed before any search. | TypeScript · React Native |
+| [**Venvy**](https://github.com/fo59/venvy) | VS Code extension that creates and repairs Python environments, finds missing packages and flags unsafe ones. In English, Turkish and Russian. | TypeScript · VS Code API |
 | [**Flight Tracker Bot**](https://github.com/fo59/flight-tracker-bot) | Telegram bot for real-time flight tracking with takeoff, landing and delay alerts. Multiple flight data APIs with fallback. | Python · asyncio · SQLite |
 | [**Student Records Manager**](https://github.com/fo59/fltk-student-manager) | Desktop app for managing student grades and exams, with search, filtering and report export. Tested and built with CI. | C++ · FLTK |
 | [**Weather App**](https://github.com/fo59/pogoda-kivy) | 7-day weather forecast with city search over 1100+ cities. | Python · Kivy |
